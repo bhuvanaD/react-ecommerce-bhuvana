@@ -1,6 +1,6 @@
 const express = require("express");
 const {getProducts, getProductsById, postProducts} = require("../controllers/productController");
-const router = express.Router();    
+const router = express.Router();    // 
 
 
 router.route("/product").get(getProducts);
